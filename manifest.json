@@ -1,0 +1,34 @@
+{
+  "id": "bks-dba-overview",
+  "name": "DBA Overview",
+  "author": {
+    "name": "Jonathan Hernandez Sanchez",
+    "url": "https://github.com/JonathanHerSa"
+  },
+  "description": "Database administration overview for Beekeeper Studio: storage inventory, schema & index health, live activity & locks, and server KPIs.",
+  "version": "1.0.0",
+  "icon": "monitoring",
+  "manifestVersion": 1,
+  "capabilities": {
+    "views": [
+      {
+        "id": "dba-overview-view",
+        "name": "DBA Overview",
+        "type": "base-tab",
+        "entry": "dist/index.html"
+      }
+    ],
+    "menu": [
+      {
+        "command": "open-dba-overview",
+        "name": "DBA Overview",
+        "view": "dba-overview-view",
+        "placement": [
+          "newTabDropdown",
+          "menubar.tools",
+          "entity.schema.context"
+        ]
+      }
+    ]
+  }
+}

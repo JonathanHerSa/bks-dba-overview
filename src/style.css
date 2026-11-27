@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light dark;
+  --dba-bg: var(--theme-bg, #1e1e1e);
+  --dba-surface: var(--query-editor-bg, #252526);
+  --dba-border: var(--border-color, rgba(128, 128, 128, 0.25));
+  --dba-text: var(--text-dark, #e5e7eb);
+  --dba-muted: var(--text-light, #9ca3af);
+  --dba-accent: var(--theme-primary, #f59e0b);
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: var(--dba-bg);
+  color: var(--dba-text);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+}
