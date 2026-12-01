@@ -1,4 +1,4 @@
-# DBA Overview (`bks-dba-overview`)
+# DBA Overview (`t3zca-dba-overview`)
 
 A Beekeeper Studio plugin built for database administrators:
 

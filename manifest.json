@@ -1,12 +1,12 @@
 {
-  "id": "bks-dba-overview",
+  "id": "t3zca-dba-overview",
   "name": "DBA Overview",
   "author": {
     "name": "Jonathan Hernandez Sanchez",
     "url": "https://github.com/JonathanHerSa"
   },
   "description": "Database administration overview for Beekeeper Studio: storage inventory, schema & index health, live activity & locks, and server KPIs.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "icon": "monitoring",
   "manifestVersion": 1,
   "capabilities": {
