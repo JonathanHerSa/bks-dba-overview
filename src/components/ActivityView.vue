@@ -91,7 +91,7 @@ const groupedNodes = computed(() => {
             </tr>
             <template v-if="groupedNodes">
               <template v-for="bucket in groupedNodes" :key="bucket.key">
-                <tr class="border-b" style="border-color: var(--dba-border); background-color: rgba(255,255,255,0.03)">
+                <tr class="border-b" style="border-color: var(--dba-border); background-color: var(--dba-surface-alt)">
                   <td colspan="6" class="px-3 py-1.5 font-mono text-xs font-semibold">
                     {{ bucket.key }}
                     <span class="ml-2 font-sans text-[11px] font-normal" style="color: var(--dba-muted)">
@@ -113,7 +113,7 @@ const groupedNodes = computed(() => {
                 <tr
                   v-for="node in bucket.items"
                   :key="node.session.pid"
-                  class="border-b last:border-b-0 hover:bg-white/5"
+                  class="dba-row-hover border-b last:border-b-0"
                   style="border-color: var(--dba-border)"
                 >
                   <td class="px-3 py-2 font-mono">
@@ -182,7 +182,7 @@ const groupedNodes = computed(() => {
             <tr
               v-for="node in tree.nodes"
               :key="node.session.pid"
-              class="border-b last:border-b-0 hover:bg-white/5"
+              class="dba-row-hover border-b last:border-b-0"
               style="border-color: var(--dba-border)"
             >
               <td class="px-3 py-2 font-mono">

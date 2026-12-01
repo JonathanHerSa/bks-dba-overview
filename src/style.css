@@ -2,12 +2,26 @@
 
 :root {
   color-scheme: light dark;
-  --dba-bg: var(--theme-bg, #1e1e1e);
-  --dba-surface: var(--query-editor-bg, #252526);
-  --dba-border: var(--border-color, rgba(128, 128, 128, 0.25));
-  --dba-text: var(--text-dark, #e5e7eb);
-  --dba-muted: var(--text-light, #9ca3af);
-  --dba-accent: var(--theme-primary, #f59e0b);
+  --dba-bg: var(--theme-bg, var(--bg-base, var(--body-bg, #1e1e1e)));
+  --dba-surface: var(--query-editor-bg, var(--bg-subtle, var(--theme-bg, #252526)));
+  --dba-surface-alt: var(--bg-hover, rgba(128, 128, 128, 0.08));
+  --dba-track: rgba(128, 128, 128, 0.22);
+  --dba-border: var(--border-color, var(--border-subtle, rgba(128, 128, 128, 0.25)));
+  --dba-text: var(--text-dark, var(--text-color, var(--text-contrast, #e5e7eb)));
+  --dba-muted: var(--text-light, var(--text-muted, #9ca3af));
+  --dba-accent: var(--theme-primary, var(--primary-solid-bg, #f59e0b));
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --dba-bg: var(--theme-bg, var(--bg-base, var(--body-bg, #ffffff)));
+  --dba-surface: var(--query-editor-bg, var(--bg-subtle, var(--theme-bg, #f4f4f5)));
+  --dba-surface-alt: var(--bg-hover, rgba(0, 0, 0, 0.04));
+  --dba-track: rgba(0, 0, 0, 0.12);
+  --dba-border: var(--border-color, var(--border-subtle, rgba(0, 0, 0, 0.14)));
+  --dba-text: var(--text-dark, var(--text-color, var(--text-contrast, #18181b)));
+  --dba-muted: var(--text-light, var(--text-muted, #52525b));
+  --dba-accent: var(--theme-primary, var(--primary-solid-bg, #d97706));
 }
 
 html,
@@ -18,6 +32,10 @@ body,
   height: 100%;
   background-color: var(--dba-bg);
   color: var(--dba-text);
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: var(--font-family, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif);
   font-size: 13px;
+}
+
+.dba-row-hover:hover {
+  background-color: var(--dba-surface-alt);
 }

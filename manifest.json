@@ -6,7 +6,7 @@
     "url": "https://github.com/JonathanHerSa"
   },
   "description": "Database administration overview for Beekeeper Studio: storage inventory, schema & index health, live activity & locks, and server KPIs.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "icon": "monitoring",
   "manifestVersion": 1,
   "capabilities": {

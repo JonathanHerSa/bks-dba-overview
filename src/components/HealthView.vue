@@ -189,7 +189,8 @@ const groupedBuckets = computed(() => {
           <p class="mt-1.5 text-xs" style="color: var(--dba-muted)">{{ finding.detail }}</p>
           <pre
             v-if="finding.recommendationSql"
-            class="mt-2 overflow-x-auto rounded bg-black/25 px-2.5 py-1.5 font-mono text-[11px]"
+            class="mt-2 overflow-x-auto rounded border px-2.5 py-1.5 font-mono text-[11px]"
+            style="border-color: var(--dba-border); background-color: var(--dba-bg)"
           >{{ finding.recommendationSql }}</pre>
         </div>
       </section>
@@ -257,7 +258,8 @@ const groupedBuckets = computed(() => {
 
         <pre
           v-if="finding.recommendationSql"
-          class="mt-2 overflow-x-auto rounded bg-black/25 px-2.5 py-1.5 font-mono text-[11px]"
+          class="mt-2 overflow-x-auto rounded border px-2.5 py-1.5 font-mono text-[11px]"
+          style="border-color: var(--dba-border); background-color: var(--dba-bg)"
         >{{ finding.recommendationSql }}</pre>
       </div>
     </div>

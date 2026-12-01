@@ -35,8 +35,17 @@ export function applyHostTheme(theme: AppTheme): void {
     styleEl.id = styleId
     document.head.appendChild(styleEl)
   }
-  styleEl.textContent = theme.cssString
-  document.documentElement.dataset.theme = theme.type
+
+  const rawCss = theme?.cssString?.trim() ?? ''
+  if (rawCss) {
+    // Beekeeper Studio sends raw CSS declarations (e.g. "--bg-base: #...;") without a selector block.
+    styleEl.textContent = rawCss.includes('{') ? rawCss : `:root {\n${rawCss}\n}`
+  }
+
+  if (theme?.type) {
+    document.documentElement.dataset.theme = theme.type
+    document.documentElement.style.colorScheme = theme.type === 'light' ? 'light' : 'dark'
+  }
 }
 
 export async function execQuery(sql: string): Promise<QueryResult> {

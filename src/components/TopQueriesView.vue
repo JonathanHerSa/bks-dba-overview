@@ -107,7 +107,7 @@ const groupedBuckets = computed(() => {
             </tr>
             <template v-if="groupedBuckets">
               <template v-for="bucket in groupedBuckets" :key="bucket.key">
-                <tr class="border-b" style="border-color: var(--dba-border); background-color: rgba(255,255,255,0.03)">
+                <tr class="border-b" style="border-color: var(--dba-border); background-color: var(--dba-surface-alt)">
                   <td colspan="6" class="px-3 py-1.5 font-mono text-xs font-semibold">
                     {{ bucket.key }}
                     <span class="ml-2 font-sans text-[11px] font-normal" style="color: var(--dba-muted)">
@@ -129,7 +129,7 @@ const groupedBuckets = computed(() => {
                 <tr
                   v-for="entry in bucket.items"
                   :key="entry.queryId"
-                  class="border-b transition-colors hover:bg-white/[0.03]"
+                  class="dba-row-hover border-b transition-colors"
                   style="border-color: var(--dba-border)"
                 >
                   <td class="max-w-md px-3 py-2 font-mono text-[11px]" :title="entry.query">
@@ -170,7 +170,7 @@ const groupedBuckets = computed(() => {
             <tr
               v-for="entry in filtered"
               :key="entry.queryId"
-              class="border-b transition-colors hover:bg-white/[0.03]"
+              class="dba-row-hover border-b transition-colors"
               style="border-color: var(--dba-border)"
             >
               <td class="max-w-md px-3 py-2 font-mono text-[11px]" :title="entry.query">

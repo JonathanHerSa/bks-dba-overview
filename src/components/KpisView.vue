@@ -59,7 +59,7 @@ const connectionPct = computed(() => {
               / {{ props.kpis.maxConnections }} ({{ connectionPct }}%)
             </span>
           </div>
-          <div v-if="connectionPct !== null" class="mt-2 h-1.5 w-full overflow-hidden rounded bg-black/25">
+          <div v-if="connectionPct !== null" class="mt-2 h-1.5 w-full overflow-hidden rounded" style="background-color: var(--dba-track)">
             <div
               class="h-full"
               :class="connectionPct >= 85 ? 'bg-red-500' : connectionPct >= 65 ? 'bg-amber-500' : 'bg-emerald-500'"

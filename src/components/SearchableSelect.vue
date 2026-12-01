@@ -111,7 +111,7 @@ onUnmounted(() => {
         <button
           v-if="!query.trim() || props.allLabel.toLowerCase().includes(query.trim().toLowerCase())"
           type="button"
-          class="flex w-full cursor-pointer items-center justify-between px-2.5 py-1.5 text-left hover:bg-white/10"
+          class="dba-row-hover flex w-full cursor-pointer items-center justify-between px-2.5 py-1.5 text-left"
           :style="props.modelValue === '' ? { color: 'var(--dba-accent)', fontWeight: 600 } : undefined"
           @click="selectValue('')"
         >
@@ -122,7 +122,7 @@ onUnmounted(() => {
           v-for="opt in filteredOptions"
           :key="opt"
           type="button"
-          class="flex w-full cursor-pointer items-center justify-between px-2.5 py-1.5 text-left font-mono hover:bg-white/10"
+          class="dba-row-hover flex w-full cursor-pointer items-center justify-between px-2.5 py-1.5 text-left font-mono"
           :style="props.modelValue === opt ? { color: 'var(--dba-accent)', fontWeight: 600 } : undefined"
           @click="selectValue(opt)"
         >
